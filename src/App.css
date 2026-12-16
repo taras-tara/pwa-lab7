@@ -1,0 +1,18 @@
+:root { color-scheme: dark; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+body { margin: 0; background: #0F172A; color: #e2e8f0; }
+.app { max-width: 1000px; margin: 0 auto; padding: 16px; }
+.header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.header h1 { margin: 0; font-size: 1.5rem; color: #38bdf8; }
+.header__actions { display: flex; gap: 10px; align-items: center; }
+.status { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; font-size: .85rem; }
+.status--on { background: #064e3b; } .status--off { background: #7f1d1d; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.btn { border: 0; border-radius: 8px; padding: 8px 14px; cursor: pointer; font-weight: 600; }
+.btn--install { background: #0284C7; color: #fff; }
+.search { width: 100%; box-sizing: border-box; margin: 16px 0; padding: 10px 12px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: inherit; }
+.grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 14px; }
+.card h2 { font-size: 1rem; margin: 6px 0; text-transform: capitalize; }
+.card p { margin: 0; font-size: .9rem; color: #94a3b8; }
+.card__id { font-size: .75rem; color: #38bdf8; }
+.info { color: #94a3b8; } .info--err { color: #f87171; }
